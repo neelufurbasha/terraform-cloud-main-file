@@ -44,6 +44,6 @@ module "dev_iam_1" {
   source              = "app.terraform.io/neelufur_devops/iam/modules"
   version             = "1.0.0"
   environment         = module.dev_vpc_1.environment
-  rolename            = "SaiTMRole"
-  instanceprofilename = "SaiTMinstprofile"
+  rolename            = "Neelu-test-Role"
+  instanceprofilename = "Neelu-test-InstanceProfile"
 }
